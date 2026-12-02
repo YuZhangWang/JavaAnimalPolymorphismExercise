@@ -30,7 +30,7 @@
 | 原始目录 | `Java/09AnimalPolymorphismExercise` |
 | 早期聚合仓库 | [`Java-Demo`](https://github.com/YuZhangWang/Java-Demo) |
 | 独立仓库 | [`JavaAnimalPolymorphismExercise`](https://github.com/YuZhangWang/JavaAnimalPolymorphismExercise) |
-| 配套博客 | [Animal Polymorphism Exercise](https://yuzhang.wang/project-java-animal-polymorphism-exercise/) |
+| 配套博客 | [Animal Polymorphism Exercise](https://yuzhang.wang/259-java-animal-polymorphism-exercise/) |
 
 ## 目录结构
 
@@ -139,7 +139,7 @@ public class Animal
 
 ## 相关文章
 
-- 博客文章：[Animal Polymorphism Exercise](https://yuzhang.wang/project-java-animal-polymorphism-exercise/)
+- 博客文章：[Animal Polymorphism Exercise](https://yuzhang.wang/259-java-animal-polymorphism-exercise/)
 - GitHub 仓库：[JavaAnimalPolymorphismExercise](https://github.com/YuZhangWang/JavaAnimalPolymorphismExercise)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
